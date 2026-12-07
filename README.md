@@ -43,7 +43,7 @@ Anexo I: Motor Implosivo Galaxias (Simulación Interactiva)
 Como validación empírica y visual del marco aquí expuesto, se anexa el enlace oficial a la interfaz del Motor Implosivo Galaxias, desarrollado por HaaPpDigitalV.
 
 Enlace de acceso:
-
+https://aerosmith01v-ai.github.io/motor-de-cuerencia-/
 
 Nota: Esta interfaz demuestra la ejecución y viabilidad del modelo de Gravedad Implosiva frente a los catálogos de rotación galáctica.
 
